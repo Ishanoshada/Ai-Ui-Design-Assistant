@@ -1,0 +1,5 @@
+{
+  "name": "AI UI Design Assistant",
+  "description": "An AI-powered assistant to help developers and designers brainstorm and visualize UI/UX ideas. Select a component, a style, and provide custom details to generate a unique UI mockup and detailed description.",
+  "requestFramePermissions": []
+}
